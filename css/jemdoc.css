@@ -453,3 +453,75 @@ h2 {
 span.highlight {
   background-color: #ffffd0;
 }
+
+/* Internship experience, matching the existing academic homepage. */
+.experience-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 10px 0;
+}
+
+.experience-logo {
+  width: 140px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.experience-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.experience-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3px 20px;
+  margin-bottom: 3px;
+  line-height: 1.25;
+}
+
+.experience-date {
+  color: #555;
+}
+
+.experience-details p {
+  margin-bottom: 2px;
+  line-height: 1.25;
+}
+
+.experience-details p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .experience-item { gap: 16px; align-items: flex-start; }
+  .experience-logo { width: 90px; height: 60px; }
+  .experience-heading { flex-direction: column; }
+}
+
+/* Keep the lab wordmark; display standalone emblems for other institutions. */
+.experience-logo img {
+  display: block;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.google-icon { width: 72px; height: 72px; }
+.experience-logo .shlab-icon { width: 132px; height: auto; object-fit: contain; }
+.cuhk-icon { width: 100px; height: 80px; object-position: left; }
+.experience-logo .zju-icon {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  object-position: center;
+}
+@media (max-width: 600px) {
+  .google-icon { width: 54px; height: 54px; }
+  .experience-logo .shlab-icon { width: 90px; height: auto; }
+  .cuhk-icon { width: 75px; height: 60px; }
+  .experience-logo .zju-icon { width: 60px; height: 60px; }
+}
